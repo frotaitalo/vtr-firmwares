@@ -578,32 +578,32 @@
   {
     "type": "software",
     "product_code": "VTRSTUDIO",
-    "version_name": "2.0.0.7",
+    "version_name": "2.0.0.8",
     "version": [
       2,
       0,
       0,
-      7
+      8
     ],
-    "download_url": "https://update.vtreffects.com.br/VTR_Studio_Installer.exe?v=2.0.0.7",
-    "sha256": "690e24f9510c3e2b619b1dfe0e296a91970662c672025f87426841034f6564dd",
-    "size_bytes": 100799928,
-    "changelog": "• Depois de atualizar, o app abre direto na versão nova (antes podia mostrar a tela da versão anterior)\n• Se outro programa estiver usando a porta do VTR Studio, o app avisa em vez de abrir a página errada\n• Retreinar NAM funcionando no macOS",
+    "download_url": "https://update.vtreffects.com.br/VTR_Studio_Installer.exe?v=2.0.0.8",
+    "sha256": "c16f498e66b90466de3a82eecac162a01b515826e13f2a4f36eafd65e61d6532",
+    "size_bytes": 50426760,
+    "changelog": "• Depois de atualizar, o app reabre já na versão nova (antes podia mostrar a tela da versão anterior até ser reaberto)\n• Windows: abre mais rápido e não deixa mais arquivos temporários acumulando a cada atualização\n• Instalador do Windows com metade do tamanho",
     "platforms": {
       "windows-x64": {
-        "url": "https://update.vtreffects.com.br/VTR_Studio_Installer.exe?v=2.0.0.7",
-        "sha256": "690e24f9510c3e2b619b1dfe0e296a91970662c672025f87426841034f6564dd",
-        "size_bytes": 100799928
+        "url": "https://update.vtreffects.com.br/VTR_Studio_Installer.exe?v=2.0.0.8",
+        "sha256": "c16f498e66b90466de3a82eecac162a01b515826e13f2a4f36eafd65e61d6532",
+        "size_bytes": 50426760
       },
       "macos-arm64": {
-        "url": "https://update.vtreffects.com.br/VTR_Studio_macOS_Update.zip?v=2.0.0.7",
-        "sha256": "590ebb58b1e7dc958bc74e84209cc467ac32e454bc99ee80f378146e7ec089c4",
-        "size_bytes": 113702284
+        "url": "https://update.vtreffects.com.br/VTR_Studio_macOS_Update.zip?v=2.0.0.8",
+        "sha256": "991739c2409630e6d5f7d2a8fb0f395da117a8e0130dd6adbf318d23e8eb7d72",
+        "size_bytes": 113701914
       },
       "macos-x64": {
-        "url": "https://update.vtreffects.com.br/VTR_Studio_macOS_Update.zip?v=2.0.0.7",
-        "sha256": "590ebb58b1e7dc958bc74e84209cc467ac32e454bc99ee80f378146e7ec089c4",
-        "size_bytes": 113702284
+        "url": "https://update.vtreffects.com.br/VTR_Studio_macOS_Update.zip?v=2.0.0.8",
+        "sha256": "991739c2409630e6d5f7d2a8fb0f395da117a8e0130dd6adbf318d23e8eb7d72",
+        "size_bytes": 113701914
       }
     }
   }
