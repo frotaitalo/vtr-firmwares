@@ -578,32 +578,32 @@
   {
     "type": "software",
     "product_code": "VTRSTUDIO",
-    "version_name": "2.0.0.6",
+    "version_name": "2.0.0.7",
     "version": [
       2,
       0,
       0,
-      6
+      7
     ],
-    "download_url": "https://update.vtreffects.com.br/VTR_Studio_Installer.exe?v=2.0.0.6",
-    "sha256": "b422b73f6e11655e144783ca69b2fd03031b74b5ed8a3357f55830c56e082cc5",
-    "size_bytes": 100799416,
-    "changelog": "• Retreinar NAM volta a funcionar no macOS\n• Imago Delay: atualizações de firmware passam a ser encontradas pelo app\n• Tela de firmware não mostra mais versão \"recomendada\" inventada quando o servidor não responde\n• Painel de firmware (Sanctum/Gold) não oferece mais reinstalar quando não há versão disponível\n• Render NAM com o mesmo nível de saída do plugin NAM",
+    "download_url": "https://update.vtreffects.com.br/VTR_Studio_Installer.exe?v=2.0.0.7",
+    "sha256": "690e24f9510c3e2b619b1dfe0e296a91970662c672025f87426841034f6564dd",
+    "size_bytes": 100799928,
+    "changelog": "• Depois de atualizar, o app abre direto na versão nova (antes podia mostrar a tela da versão anterior)\n• Se outro programa estiver usando a porta do VTR Studio, o app avisa em vez de abrir a página errada\n• Retreinar NAM funcionando no macOS",
     "platforms": {
       "windows-x64": {
-        "url": "https://update.vtreffects.com.br/VTR_Studio_Installer.exe?v=2.0.0.6",
-        "sha256": "b422b73f6e11655e144783ca69b2fd03031b74b5ed8a3357f55830c56e082cc5",
-        "size_bytes": 100799416
+        "url": "https://update.vtreffects.com.br/VTR_Studio_Installer.exe?v=2.0.0.7",
+        "sha256": "690e24f9510c3e2b619b1dfe0e296a91970662c672025f87426841034f6564dd",
+        "size_bytes": 100799928
       },
       "macos-arm64": {
-        "url": "https://update.vtreffects.com.br/VTR_Studio_macOS_Update.zip?v=2.0.0.6",
-        "sha256": "2deeccc69a22f6aeedd2a16e3474f80b3c23aecaa8b387b2877853a13b42385b",
-        "size_bytes": 113701720
+        "url": "https://update.vtreffects.com.br/VTR_Studio_macOS_Update.zip?v=2.0.0.7",
+        "sha256": "590ebb58b1e7dc958bc74e84209cc467ac32e454bc99ee80f378146e7ec089c4",
+        "size_bytes": 113702284
       },
       "macos-x64": {
-        "url": "https://update.vtreffects.com.br/VTR_Studio_macOS_Update.zip?v=2.0.0.6",
-        "sha256": "2deeccc69a22f6aeedd2a16e3474f80b3c23aecaa8b387b2877853a13b42385b",
-        "size_bytes": 113701720
+        "url": "https://update.vtreffects.com.br/VTR_Studio_macOS_Update.zip?v=2.0.0.7",
+        "sha256": "590ebb58b1e7dc958bc74e84209cc467ac32e454bc99ee80f378146e7ec089c4",
+        "size_bytes": 113702284
       }
     }
   }
